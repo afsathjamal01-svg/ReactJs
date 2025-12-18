@@ -1,0 +1,42 @@
+ .mobile-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #ddd;
+  background: #fff;
+  padding: 8px 0;
+  z-index: 999;
+  
+ }
+
+.nav-item {
+  text-align: center;
+  font-size: 12px;
+  color: #444;
+  text-decoration: none;
+}
+
+.nav-item i {
+  font-size: 20px;
+  display: block;
+}
+
+.nav-item i:hover{
+  color: #ff7035;
+}
+
+@media (min-width: 992px) {
+  .mobile-nav{
+    display: none !important;
+  }
+}
+
+
+@media (max-width: 991px) {
+  .mobile-nav {
+    display: flex;
+  }
+}

@@ -1,0 +1,321 @@
+/* ---------- TOP SMALL LINKS ---------- */
+.small-links a {
+  font-size: 12px;
+  color: #8b7979;
+  margin-right: 52px;
+  text-decoration: none;
+}
+
+.small-links a:hover {
+  color: #e84d15 !important;
+}
+
+.navbar-top {
+  background-color: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+
+.main-nav .nav-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;
+  max-width: 1150px;
+  margin: 0 auto;
+  max-height: 100px;
+}
+
+
+.nav-container {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 0 8px;
+}
+/* search bar*/
+.searchbar-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.simple-search {
+  display: flex;
+  align-items: center;
+  width: 250px;
+  border-bottom: 1px solid #999;
+  padding: 4px 2px;
+}
+
+.simple-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  background: transparent;
+}
+
+.simple-search i {
+  font-size: 18px;
+  margin-left: 6px;
+  color: #555;
+  cursor: pointer;
+}
+
+/* Dropdown */
+.search-results {
+  position: absolute;
+  top: 35px;
+  background: #fff;
+  width: 250px;
+  border: 1px solid #ddd;
+  z-index: 999;
+}
+
+.search-item {
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.search-item:hover {
+  background-color: #f2f2f2;
+}
+.search-wrapper {
+  position: relative;
+}
+
+.search-results {
+  position: absolute;
+  top: 35px;
+  background: #fff;
+  width: 100%;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  z-index: 999;
+}
+
+.search-item {
+  padding: 8px 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.search-item:hover {
+  background-color: #f4f4f4;
+}
+.mobile-search-slide {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100vh;
+  background: #fff;
+  transition: 0.3s ease;
+  z-index: 9999;
+  padding: 10px;
+}
+
+.mobile-search-slide.show {
+  left: 0;
+}
+
+.mobile-search-header {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  gap: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.mobile-search-header i {
+  font-size: 20px;
+   
+  cursor: pointer;
+}
+
+.mobile-search-header input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 18px;
+}
+
+.mobile-search-results {
+  padding: 10px;
+}
+
+.mobile-search-item {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  margin-left: 200px;
+}
+
+
+
+
+/* Slide-down animation */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+ 
+
+ .menu,
+.mobile-logo{
+  display: none;
+}
+/* ---------- LOGO CENTER ---------- */
+.logo-col {
+  text-align: center;
+  flex: 0 0 300px;
+}
+
+.brand-logo {
+  height: 80px;
+  object-fit: contain;
+}
+
+/* ---------- ICONS RIGHT ---------- */
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  position: relative;
+}
+
+.icon-img {
+  max-width: 35px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.icon-img:hover {
+  transform: scale(1.15);
+}
+
+/* TEXT beside icons */
+.icon-group {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  line-height: 1;
+  cursor: pointer;
+  align-items: flex-start;
+}
+.icon-link,
+.nav-link-item {
+  text-decoration: none;
+  color: inherit;
+}
+.popup-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+ 
+
+.top-text {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+.sub-text {
+  font-size: 11px;
+  color: #ff7035;
+  cursor: pointer;
+
+}
+  
+.credits-text {
+  text-decoration: none !important;
+  
+}
+  
+
+.category-navbar {
+  border-bottom: 1px solid #eee;
+  position: relative;
+  width: 100%;
+}
+
+.category-link {
+  color: #333 !important;
+  font-size: 15px;
+}
+
+.category-link:hover {
+  color: #d35400 !important;
+}
+.mania-offers {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.mania-img {
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+
+.mania-img:hover {
+  transform: scale(1.02);
+}
+
+ 
+
+/* ---------- MOBILE RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .logo-col {
+    flex: 1;
+  }
+
+   
+
+  .nav-icons {
+    gap: 10px;
+    position: relative;
+    
+  }
+
+  .navbar-nav .nav-link {
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    
+  }
+
+  .hide-mobile {
+    display: none !important;
+  }
+  .icon{
+    margin-left: 500px;
+    
+  }
+   .menu,
+  .mobile-logo {
+    display: inline-block;
+  }
+
+  .menu {
+    font-size: 26px;
+    cursor: pointer;
+    margin-right: 10px;
+  }
+
+  .mobile-logo {
+    height: 32px;
+    object-fit: contain;
+  }
+}
+
+ 
+
+
+

@@ -1,0 +1,66 @@
+  /* Main dropdown container */
+.category-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 80%;
+  background: #ffffff;
+  padding: 25px 40px;
+  display: none;        /* hidden */
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  z-index: 999;
+  overflow: hidden;
+  overflow-x: hidden;
+  display: grid;
+  grid-template-columns: repeat(9,1fr);
+  gap: 25px;
+}
+
+.category-menu.show {
+  display: grid !important;        /* show */
+}
+
+/* Each column */
+.menu-section h4 {
+  font-size: 12px;
+  color: #d35400;       /* Pepperfry orange */
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.menu-section a {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 10px;
+  color: #333;
+  text-decoration: none;
+}
+
+.menu-section a:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+
+.menu-section:nth-child(1) {
+  background: #f3f3f3;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+
+@media (max-width: 768px) {
+  .category-menu {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 20px;
+    top: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .category-menu {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}

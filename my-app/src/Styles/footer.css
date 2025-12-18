@@ -1,0 +1,129 @@
+ .title {
+  font-weight: 600;
+  color: #7c5a3a;
+}
+
+.brand-card {
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  transition: 0.3s ease;
+}
+
+ 
+
+.brand-img {
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+.info-text {
+  line-height: 1.7;
+  font-size: 15px;
+  color: #444;
+}
+
+.section-title {
+  color: #7c5a3a;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.faq-title {
+  font-weight: 600;
+  color: #333;
+}
+
+.faq-question {
+  font-weight: 600;
+  color: #222;
+}
+
+.faq-answer {
+  color: #555;
+  line-height: 1.6;
+}
+
+.most-searched-title {
+  font-weight: 600;
+  color: #7c5a3a;
+}
+
+.tags-container .tag {
+  margin-right: 10px;
+  color: #d9534f;
+  cursor: pointer;
+  font-size: 14px;
+  display: inline-block;
+}
+
+.tags-container .tag:hover {
+  text-decoration: underline;
+}
+.footer {
+  background: #f7f7f7;
+  border-top: 1px solid #ddd;
+}
+
+.footer-title {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-list li {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.footer-list li:hover {
+  color: #d9534f;
+  text-decoration: underline;
+}
+.follow-us {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.follow-us h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #333;
+  font-weight: 600;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-icons a {
+  font-size: 30px;
+  transition: 0.2s ease;
+}
+.social-icons a:nth-child(1) { color: #E4405F;}
+.social-icons a:nth-child(3) { color: #BD081C; } 
+.social-icons a:nth-child(4) { color: #0A66C2; }  
+.social-icons a:nth-child(5) { color: #FF0000; }  
+.social-icons a:nth-child(6) { color: #1DA1F2; }  
+
+.social-icons a:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+
+
+.footer-bottom {
+  color: #777;
+  font-size: 14px;
+}
+ 

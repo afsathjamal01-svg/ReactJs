@@ -1,0 +1,59 @@
+.sofa-page {
+  padding: 20px;
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #7c5a3a;
+}
+
+.sofa-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.sofa-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.sofa-card:hover {
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.sofa-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.sofa-card h4 {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+.price {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.sofa-card button {
+  background: #ee8a2d;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.sofa-card button:hover {
+  background: #5a3d2b;
+}
