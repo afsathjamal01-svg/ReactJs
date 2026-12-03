@@ -50,8 +50,9 @@ function sofapage() {
               className="category-img"
               alt="sofas"
               />
+              </Link>
            <p className="category-name">Sofas</p>
-           </Link>
+           
           </Col>
              
           {/* 2 */}

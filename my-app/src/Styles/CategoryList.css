@@ -22,7 +22,12 @@
 }
 
 .category-item {
+  display: inline;
+  flex-direction: row;
   padding: 14px;
   border-bottom: 1px solid #eee;
   font-size: 15px;
+}
+.dropdown{
+  margin-left: 650px;
 }

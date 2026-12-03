@@ -19,7 +19,7 @@ import CategoryDropdown from "../Components/CategoryDropdown"
 
 
 
-const AppNavbar = () => {
+const AppNavbar = ( cartCount) => {
   const [openDropdown,setOpenDropdown] = useState(false)
   const[popupOpen,setPopupOpen] =useState(false)
     const [searchTerm, setSearchTerm] = useState("");
@@ -174,8 +174,14 @@ const filteredFurniture = furnitureList.filter(item =>
     <img src={heartIcon} className="icon-img" />
   </Link>
 
-  <Link to="/cart" className="icon-link">
-    <img src={cartIcon} className="icon-img" />
+  <Link to="/cart" className="cart-wrapper">
+  
+  
+    <img src={cartIcon} className="icon-img"  alt="cart"/>
+    {cartCount >  0 && (
+      <span className= "cart-count">{cartCount}</span>
+    )}
+  
   </Link>
           </div>
         </div>

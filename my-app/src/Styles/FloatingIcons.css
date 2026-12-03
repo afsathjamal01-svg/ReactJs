@@ -62,4 +62,7 @@
   .float-chat img {
     width: 60px;
   }
+  .hide-moblie{
+    display: none;
+  }
 }

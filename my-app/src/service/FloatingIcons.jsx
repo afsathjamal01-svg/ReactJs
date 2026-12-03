@@ -5,9 +5,9 @@ import help from "../assets/icons/help.webp"
 import chat from "../assets/icons/chat.webp"
 const FloatingIcons = () => {
   return (
-    <div className="floating-icons">
+    <div className="floating-icons hide-mobile">
 
-      <div className="float-item">
+      <div className="float-item ">
         <img src={phone} alt="Buy On Phone" />
         <span>Buy On<br/>Phone</span>
       </div>

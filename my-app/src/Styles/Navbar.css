@@ -189,11 +189,7 @@
   position: relative;
 }
 
-.icon-img {
-  max-width: 35px;
-  cursor: pointer;
-  transition: 0.2s ease;
-}
+ 
 
 .icon-img:hover {
   transform: scale(1.15);
@@ -216,6 +212,27 @@
 .popup-wrapper {
   position: relative;
   display: inline-block;
+}
+.cart-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.icon-img {
+  width: 28px;
+  height: 28px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: red;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
 }
 
  

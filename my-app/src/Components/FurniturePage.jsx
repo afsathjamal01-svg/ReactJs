@@ -18,7 +18,7 @@ import cabinetImg from "../assets/Cabinet.webp"
 import BarImg from "../assets/BarFurniture.webp"
 import StoregeBed from "../assets/storegeBeds.webp"
 import ExploreDining from"../assets/ExploreDiningSet.webp";
-
+ 
   const FurniturePage = () => {
   return (
 
